@@ -385,3 +385,4 @@ if [[ -n ${GHOSTTY_RESOURCES_DIR:-} && ${TERM:-} == xterm-ghostty ]] && (( $+com
 	add-zsh-hook preexec _cursor_fx_enter
 	add-zsh-hook precmd _cursor_fx_done
 fi
+export SSH_AUTH_SOCK="$XDG_RUNTIME_DIR/ssh-agent.socket"
